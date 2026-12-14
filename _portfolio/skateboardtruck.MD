@@ -16,7 +16,7 @@ gallery:
 |---|---|---|---|
 | Rider + Board Weight | 250 N per axle end (500 N total) | Cylindrical bearing-seat faces at both axle ends, perpendicular to the deck | Assuming a combined rider and board mass of 100 kg, the total weight is 981 N, rounded to 1000 N. Dividing by 2 trucks and 2 axle ends per truck gives approximately 250 N per axle end. |
 | Lateral Carving | 200 N per axle end (400 N total) | Axial bearing load-transfer faces at both axle ends, parallel to the axle | Assuming a lateral acceleration of 0.8g during aggressive carving, the total lateral force is 100 × 0.8 × 9.81 = 784.8 N. Assuming equal distribution across 2 trucks and 2 axle ends per truck gives approximately 196 N per axle end, rounded to 200 N. |
-
+| Curb Impact | 1000 N | Cylindrical bearing-seat faces at one axle end, perpendicular to the deck | Simulates a single wheel encountering a curb or uneven surface. An assumed dynamic amplification factor of 4 is applied to the normal static wheel load of 250 N, resulting in an equivalent static impact load of 1000 N. |
 
 
 
