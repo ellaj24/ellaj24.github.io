@@ -21,6 +21,9 @@ gallery:
 | Motor Drive Torque | 8 N·m (8000 N·mm) | Four preserved mounting pad faces, about the motor shaft axis | The Flipsky 6374 motor produces 8 N·m of torque, as specified in the assignment. The motor mounting plate must resist the reaction torque generated during propulsion. |
 | Motor Pulley Belt Force | 800 N | Remote force at the center of the motor pulley, directed toward the wheel pulley | The 18-tooth motor pulley has a belt pitch of 5 mm, giving a pitch radius of 14.32 mm. Dividing the motor torque of 8000 N·mm by the pitch radius gives a belt tension difference of approximately 559 N. A resultant radial force of 800 N is assumed to account for belt pretension. |
 | Wheel Pulley Belt Reaction | 800 N | Cylindrical bearing-seat faces at the motor-side axle end, directed toward the motor pulley | The timing belt pulls the motor and wheel pulleys toward each other. An opposing radial force of 800 N is applied to the motor-side axle to represent the belt force transferred through the wheel bearings. |
+| Motor Weight | 8.5 N | Remote force at the approximate center of mass of the motor, directed toward the ground and transferred through the four motor mounting pads | Assuming a motor mass of 0.85 kg, the gravitational force is 0.85 × 9.81 = 8.34 N, rounded to 8.5 N. The remote force accounts for the bending moment caused by the offset between the motor's center of mass and the mounting plate. |
+| Regenerative Braking Torque | 8 N·m (8000 N·mm) | Four preserved motor mounting pad faces, about the motor shaft axis, opposite to propulsion torque | During regenerative braking, the motor applies torque opposite to the direction of propulsion. A maximum braking torque equal to the specified driving torque of 8 N·m is assumed. Rider weight, motor weight, and radial belt forces remain applied simultaneously. |
+
 
 # CAD Model
 
