@@ -48,12 +48,11 @@ gallery:
 
 # CAD Model
 
+## Steel Model
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfdbf1e708145c2fa7?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH90d2dQT28d5b602811173105476a813c84?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
-
-
-
- 
+## Aluminum Model
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf235c6ff1ce9a6c2b?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 
 
