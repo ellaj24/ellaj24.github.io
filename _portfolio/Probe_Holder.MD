@@ -83,16 +83,18 @@ The probe holders in the final iteration were able to accommodate both probe siz
 
 Although the probe holders functioned as intended, the final iteration of the hand cuff did not fit securely enough around Ellie's hand. During testing, Ellie indicated that the device was too loose.
 
-Because the device is intended to hold the probe while pressure is being applied, it is important that the hand cuff does not shift relative to her hand. Thus, the fit of the hand cuff is one of the main limitations of the final design.
+Additionally, during testing, it became evident that the device would be more suitable if the probe holder were positioned on the side of her palm rather than on top of her hand. This was a consideration that became more apparent when testing the physical prototype than when designing the device in Fusion 360.
 
 # Discussion and Future Improvements
 
 If I were to complete another iteration of the device, I would decrease the size of the hand cuff to create a tighter fit around Ellie's hand. Because the nylon is flexible, the opening could be made smaller while still allowing Ellie to easily put on and remove the device.
 
+I would also change the position of the probe holder so that it is mounted on the side of her palm rather than on top of her hand. Based on the observations made during testing, this orientation would be more suitable for Ellie. The revised positioning would need to be tested to ensure that she could comfortably apply pressure to the probe while maintaining her existing wrist mobility.
+
 However, care would need to be taken to ensure that decreasing the size of the hand cuff does not cause discomfort or restrict her wrist mobility. The device must be tight enough to remain in place while pressure is applied to the probe but not so tight that it becomes uncomfortable to wear.
 
-I would retain the geometry of the probe holders because they appropriately accommodated both probe sizes and allowed for easy insertion and removal.
+I would retain the clip geometry of the probe holders because they appropriately accommodated both probe sizes and allowed for easy insertion and removal.
 
 Further testing could be done to determine how well the device maintains its position when pressure is applied to the probe and after repeated insertion and removal of the probes. It would also be beneficial to evaluate the fit and comfort of the device over longer periods of use.
 
-Overall, top-down modeling was particularly useful for this project because the geometry of the device was dependent on both the shape of Ellie's hand and the geometries of the ultrasound probes. Additionally, by considering the material properties of nylon during the design process, I was able to create a device that accommodated multiple probe sizes without requiring multiple moving components.
+Overall, top-down modeling was particularly useful for this project because the geometry of the device was dependent on both the shape of Ellie's hand and the geometries of the ultrasound probes. Additionally, by considering the material properties of nylon during the design process, I was able to create a device that accommodated multiple probe sizes without requiring multiple moving components. This project also demonstrated the importance of testing physical prototypes with the intended user, as some limitations of the design were not apparent during CAD modeling alone.
