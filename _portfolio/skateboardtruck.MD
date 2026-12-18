@@ -30,9 +30,20 @@ To improve this process, forces and accelerations could be measured while riding
 
 ## Comparison of AlSi10Mg and 17-4 PH stainless steel
 
-Both materials were studied using the same loads, constraints, and minimum safety factor target of 2. The mass of the AlSi10Mg outcome was **[mass]**, while the mass of the 17-4 PH stainless steel outcome was **[mass]**. The minimum safety factors were **[safety factor]** and **[safety factor]**, respectively.
+Both materials were studied using the same loads, constraints, unrestricted manufacturing method, and minimum safety factor target of 2. The following values were obtained from the final converged outcomes in Fusion 360.
 
-Because stainless steel has a greater strength and stiffness than aluminum, less material by volume may be necessary to withstand the same loads. However, stainless steel also has a much greater density. Thus, a design that uses less material by volume is not necessarily lighter. For an application such as a skateboard, minimizing mass is desirable, but the strength and stiffness of the component must also be considered.
+| Property | AlSi10Mg Aluminum | 17-4 PH Stainless Steel |
+|---|---:|---:|
+| Mass (kg) | 0.231 | 0.197 |
+| Volume (mm³) | 86,591.215 | 25,309.049 |
+| Maximum von Mises stress (MPa) | 120 | 269.241 |
+| Minimum safety factor | 2.000 | 2.228 |
+| Maximum displacement (mm) | 0.743 | 1.196 |
+| Number of iterations | 31 | 28 |
+
+Although stainless steel has a much greater density than aluminum, the stainless steel outcome was approximately 14.7% lighter than the aluminum outcome. This is because the greater strength of stainless steel allowed for a reduction in material volume of approximately 70.8%. This difference can also be seen in the resulting geometries, as the stainless steel outcome consists of thinner structures and larger open regions than the aluminum outcome.
+
+Both outcomes met the minimum safety factor requirement of 2. However, the stainless steel outcome had a greater maximum displacement despite having a higher safety factor. Thus, although the stainless steel outcome was lighter and had a greater margin against yielding, the aluminum outcome experienced less deformation under the applied loads. This demonstrates that minimizing mass does not necessarily result in the stiffest design.
 
 ## Critique of generative design
 
