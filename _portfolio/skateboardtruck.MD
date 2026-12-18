@@ -24,8 +24,15 @@ gallery:
 | Motor Weight | 8.5 N | Remote force at the approximate center of mass of the motor, directed toward the ground and transferred through the four motor mounting pads | Assuming a motor mass of 0.85 kg, the gravitational force is 0.85 × 9.81 = 8.34 N, rounded to 8.5 N. The remote force accounts for the bending moment caused by the offset between the motor's center of mass and the mounting plate. |
 | Regenerative Braking Torque | 8 N·m (8000 N·mm) | Four preserved motor mounting pad faces, about the motor shaft axis, opposite to propulsion torque | During regenerative braking, the motor applies torque opposite to the direction of propulsion. A maximum braking torque equal to the specified driving torque of 8 N·m is assumed. Rider weight, motor weight, and radial belt forces remain applied simultaneously. |
 
+### Motor and Pulley Operation
 
+![Motor and Pulley Operation](/assets/img/motor.gif)
+
+### Truck Rotation and Turning
+
+![Truck Rotation and Turning](/assets/img/rotate.gif)
 # CAD Model
+
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH90d2dQT28d5b602811173105476a813c84?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
