@@ -31,6 +31,21 @@ gallery:
 ### Truck Rotation and Turning
 
 ![Truck Rotation and Turning](/assets/img/rotate.gif)
+
+## Physical SLS Printed Prototype
+
+### Standalone Printed Truck Hanger
+
+![Standalone Printed Truck Hanger](/assets/img/alone.jpeg)
+
+### Assembled Truck – Front View
+
+![Assembled Truck Front View](/assets/img/assembledfront.jpeg)
+
+### Assembled Truck – Side View
+
+![Assembled Truck Side View](/assets/img/assembledside.jpeg)
+
 # CAD Model
 
 
