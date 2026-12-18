@@ -2,8 +2,8 @@
 title: "Adaptive Ultrasound Probe Holder"
 excerpt: "An SLS-printed adaptive ultrasound probe holder designed using top-down modeling."
 header:
-  image: /assets/img/Elliedevicealone.jpeg
-  teaser: /assets/img/Elliedevicealone.jpeg
+  image: /assets/img/ellieheader.PNG
+  teaser: /assets/img/elliemainrender.PNG
 
 ---
 
@@ -34,6 +34,12 @@ I chose to design a clip-style device because I wanted Ellie to be able to easil
 A similar clip-style mechanism was used to hold the ultrasound probe in place. Because the device needed to accommodate two different probe sizes, the flexibility of the material was an important consideration when determining the dimensions of the probe holder.
 
 The probe holder was modeled based on the geometry of the smaller ultrasound probe. The intention was for the holder to securely fit the smaller probe while being flexible enough to expand around the larger probe. Thus, both probes could be used with the same device without requiring interchangeable components or an additional adjustment mechanism.
+
+## Final Design Rendering
+
+![Adaptive ultrasound probe holder rendering](/assets/img/elliemainrender.PNG)
+
+*Fusion 360 rendering of the adaptive ultrasound probe holder.*
 
 ## Fusion 360 CAD model
 
