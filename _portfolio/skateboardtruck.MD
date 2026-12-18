@@ -4,7 +4,7 @@ excerpt: "A skateboard truck optimized with generative design."
 header:
   image: /assets/img/header.png
 
-  teaser: /assets/img/squareassembly.png
+  teaser: /assets/img/header.png
 gallery:
 
    
