@@ -12,15 +12,51 @@ gallery:
 
 ## Powder bed fusion and generative design
 
+Generative design is a method of designing components based on a set of structural and geometric requirements. Rather than manually determining where material should be placed, the user defines the loads, constraints, preserve geometries, and obstacle geometries, and the software determines where material is necessary. Because the resulting geometries are often organic and irregular in shape, they can be difficult to manufacture using traditional methods. Powder bed fusion allows for the fabrication of these complex geometries as material is fused together layer by layer. Thus, the pairing of these two technologies allows for the design and fabrication of lightweight components with fewer geometric limitations.
+
+An additional advantage of generative design is its ability to reduce the number of components in an assembly. For example, [General Motors worked with Autodesk](https://www.autodesk.com/customer-stories/general-motors-generative-design) to redesign a seat bracket that originally consisted of eight separate components. Using generative design, over 150 designs were generated. The selected design consisted of a single stainless steel component that was 40% lighter and 20% stronger than the original assembly. Reducing the number of components also reduces the number of connections between parts and the amount of assembly required. This is similar to what was done in this project, as the truck hanger and motor mounting plate were combined into a single component.
+
 ## Determining the load cases
+
+To determine the loads applied to my model, I considered the forces the truck would experience during normal riding as well as during more extreme situations. Because the exact forces experienced by the truck are unknown, many of the values used were estimations.
+
+To account for the weight of the rider and skateboard, a total mass of 100 kg was assumed. Assuming the weight is evenly distributed between the four wheels, a force of approximately 250 N was applied to each axle end. To account for turning, lateral forces of 200 N were applied along the axle. Additionally, to account for a wheel hitting a bump or curb, a force four times the static wheel load (1000 N) was applied to each axle end in separate load cases.
+
+The motor torque of 8 N·m was given in the assignment. Using the pitch diameter of the 18-tooth motor pulley, the difference in belt tensions was calculated to be approximately 559 N. To account for belt pretension, a radial force of 800 N was assumed and applied to both the motor and wheel pulley locations in opposing directions. Remote forces were used to account for the distance of the motor pulley and the center of mass of the motor from the mounting plate.
+
+It was also necessary to consider which forces would occur simultaneously. For example, because a rider would be standing on the skateboard while the motor is operating, the rider's weight was included in the motor drive load case.
+
+To improve this process, forces and accelerations could be measured while riding the skateboard under different conditions. This would allow for more accurate load magnitudes and reduce the number of assumptions made.
 
 ## Comparison of AlSi10Mg and 17-4 PH stainless steel
 
+Both materials were studied using the same loads, constraints, and minimum safety factor target of 2. The mass of the AlSi10Mg outcome was **[mass]**, while the mass of the 17-4 PH stainless steel outcome was **[mass]**. The minimum safety factors were **[safety factor]** and **[safety factor]**, respectively.
+
+Because stainless steel has a greater strength and stiffness than aluminum, less material by volume may be necessary to withstand the same loads. However, stainless steel also has a much greater density. Thus, a design that uses less material by volume is not necessarily lighter. For an application such as a skateboard, minimizing mass is desirable, but the strength and stiffness of the component must also be considered.
+
 ## Critique of generative design
+
+One limitation I encountered while using generative design was that the software does not consider how components are assembled unless the space required for assembly is defined as obstacle geometry. For example, one of my initial outcomes had a bump between the two bearing locations on the axle. Although the bearings could theoretically sit in their designated locations, the inner bearing could not be slid onto the axle. Thus, additional obstacle geometry was necessary to restrict material from being generated between the bearings.
+
+Another limitation is that the generated geometries are not necessarily easy to manufacture. In a [study conducted by NASA](https://ntrs.nasa.gov/citations/20220012523), several limitations of metal additive manufacturing were discussed, including poor dimensional tolerances relative to CNC machining, greater surface roughness, and material properties that vary depending on the printing process. Thus, additional machining and testing may be necessary.
+
+I think generative design is most useful in applications where minimizing weight and reducing the number of components are of great importance, such as in the aerospace and automotive industries. However, for simpler components, the time required to define the geometries, determine the loads, and generate outcomes may not be worth the benefits. Although generative design can reduce the amount of manual modeling required, it is still necessary for the user to understand how the component functions and ensure that the resulting design is practical.
 
 # Loads
 
-<!-- Existing force table -->
+| Name | Magnitude | Location | Rationale |
+|---|---|---|---|
+| Rider + Board Weight | 250 N per axle end (500 N total) | Cylindrical bearing-seat faces at both axle ends, perpendicular to the deck | Assuming a combined rider and board mass of 100 kg, the total weight is 981 N, rounded to 1000 N. Dividing by 2 trucks and 2 axle ends per truck gives approximately 250 N per axle end. |
+| Lateral Carving | 200 N per axle end (400 N total) | Axial bearing load-transfer faces at both axle ends, parallel to the axle | Assuming a lateral acceleration of 0.8g during aggressive carving, the total lateral force is 100 × 0.8 × 9.81 = 784.8 N. Assuming equal distribution across 2 trucks and 2 axle ends per truck gives approximately 196 N per axle end, rounded to 200 N. |
+| Left Wheel Impact | 1000 N | Cylindrical bearing-seat faces at the left axle end, perpendicular to the deck | Simulates the left wheel encountering a curb or uneven surface. An assumed dynamic amplification factor of 4 is applied to the static wheel load of 250 N, resulting in an equivalent static impact load of 1000 N. |
+| Right Wheel Impact | 1000 N | Cylindrical bearing-seat faces at the right axle end, perpendicular to the deck | Simulates the right wheel encountering a curb or uneven surface. Both sides are evaluated independently because the integrated motor mount creates an asymmetric hanger geometry. |
+| Motor Drive Torque | 8 N·m (8000 N·mm) | Four preserved mounting pad faces, about the motor shaft axis | The Flipsky 6374 motor produces 8 N·m of torque, as specified in the assignment. The motor mounting plate must resist the reaction torque generated during propulsion. |
+| Motor Pulley Belt Force | 800 N | Remote force at the center of the motor pulley, directed toward the wheel pulley | The 18-tooth motor pulley has a belt pitch of 5 mm, giving a pitch radius of 14.32 mm. Dividing the motor torque of 8000 N·mm by the pitch radius gives a belt tension difference of approximately 559 N. A resultant radial force of 800 N is assumed to account for belt pretension. |
+| Wheel Pulley Belt Reaction | 800 N | Cylindrical bearing-seat faces at the motor-side axle end, directed toward the motor pulley | The timing belt pulls the motor and wheel pulleys toward each other. An opposing radial force of 800 N is applied to the motor-side axle to represent the belt force transferred through the wheel bearings. |
+| Motor Weight | 8.5 N | Remote force at the approximate center of mass of the motor, directed toward the ground and transferred through the four motor mounting pads | Assuming a motor mass of 0.85 kg, the gravitational force is 0.85 × 9.81 = 8.34 N, rounded to 8.5 N. The remote force accounts for the bending moment caused by the offset between the motor's center of mass and the mounting plate. |
+| Regenerative Braking Torque | 8 N·m (8000 N·mm) | Four preserved motor mounting pad faces, about the motor shaft axis, opposite to propulsion torque | During regenerative braking, the motor applies torque opposite to the direction of propulsion. A maximum braking torque equal to the specified driving torque of 8 N·m is assumed. Rider weight, motor weight, and radial belt forces remain applied simultaneously. |
+
+# Motor and Truck Movement
 
 ## Motor and Pulley Operation
 
