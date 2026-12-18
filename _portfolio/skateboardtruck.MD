@@ -2,9 +2,9 @@
 title: "Skateboard Truck"
 excerpt: "A skateboard truck optimized with generative design."
 header:
-  image: /assets/img/pliers_main.jpeg
+  image: /assets/img/header.png
 
-  teaser: /assets/img/pliers_main.jpeg
+  teaser: /assets/img/squareassembly.png
 gallery:
   - image_path: /assets/img/pliers_iteration.jpeg
 
