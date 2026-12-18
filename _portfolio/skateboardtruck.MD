@@ -6,7 +6,6 @@ header:
 
   teaser: /assets/img/squareassembly.png
 gallery:
-  - image_path: /assets/img/pliers_iteration.jpeg
 
    
 ---
@@ -55,6 +54,3 @@ gallery:
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf235c6ff1ce9a6c2b?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 
-
-
-{% include gallery caption="Iterations" %}
